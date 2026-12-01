@@ -28,7 +28,7 @@ jobs:
 
       - name: Get metadata for docker build
         id: meta
-        uses: docker/metadata-action@v4.6.0
+        uses: docker/metadata-action@v6.2.0
         with:
           images: |
             ${{ env.IMAGE_NAME }}
